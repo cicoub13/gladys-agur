@@ -4,6 +4,8 @@ All notable changes to the Agur integration for Gladys Assistant.
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-18
+
 ### Security
 
 - The Docker image is now based on Alpine 3.25, which fixes the BusyBox and
