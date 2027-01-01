@@ -4,6 +4,8 @@ All notable changes to the Agur integration for Gladys Assistant.
 
 ## [Unreleased]
 
+## [0.1.6] - 2027-01-01
+
 ### Security
 
 - The `ws` WebSocket library is updated to 8.23.4, which fixes two denial of
